@@ -12,7 +12,7 @@ const PRIORITY_BASE: Record<Ticket["priority"], number> = {
 
 export function calculateUrgency(ticket: Ticket) {
   if (ticket.status === "resolved") {
-    return { score: 0, level: "RESOLVED" };
+    return { score: 31, level: "RESOLVED" };
   }
 
   const ageInDays = Math.floor(
